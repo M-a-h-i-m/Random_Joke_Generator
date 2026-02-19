@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212; /* Dark background color */
+  color: #f0f0f0; /* Light text color for readability */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+  background-color: #1e1e1e; /* Dark container background */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 400px; /* Limits width on larger screens */
+  margin: 0 auto;
+ 
+}
+
+h1 {
+  font-size: 24px;
+  color: #f0f0f0; /* Light color for the header */
+  margin-bottom: 15px;
+}
+
+button {
+  background-color: #007BFF; /* Blue button color */
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #f0f0f0; /* Light color for the text */
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+  .container {
+      width: 100%;
+      max-width: 320px;
+  }
+
+  h1 {
+      font-size: 20px; /* Slightly smaller heading for small screens */
+  }
+
+  button {
+      padding: 10px 15px; /* Adjust button padding for small screens */
+      font-size: 14px;
+  }
+
+  p {
+      font-size: 16px; /* Slightly smaller text for better readability */
+  }
+}
+
+@media (max-width: 400px) {
+  h1 {
+      font-size: 18px; /* Further reduce heading size for very small screens */
+  }
+
+  button {
+      padding: 8px 12px;
+      font-size: 12px; /* Adjust the font size of the button */
+  }
+
+  p {
+      font-size: 14px;
+  }
+}
